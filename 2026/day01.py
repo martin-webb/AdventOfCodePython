@@ -1,5 +1,5 @@
 from collections import Counter
-from collections.abc import Sequence
+import math
 from pathlib import Path
 from time import time
 
@@ -8,22 +8,15 @@ DAY = 1
 NAME = "Dusty Shed"
 
 
-def prod(x: Sequence) -> int:
-    p = 1
-    for n in x:
-        p *= n
-    return p
-
-
 def part1(input: str) -> int:
     counts = Counter(input.strip().split())
-    result = prod([int(c[0]) for c in counts.most_common()[:3]])
+    result = math.prod([int(c[0]) for c in counts.most_common()[:3]])
     return result
 
 
 def part2(input: str) -> int:
     counts = Counter(input.strip().split())
-    result = prod([int(c[0]) for c in counts.most_common()[:-4:-1]])
+    result = math.prod([int(c[0]) for c in counts.most_common()[:-4:-1]])
     return result
 
 
