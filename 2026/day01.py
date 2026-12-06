@@ -24,8 +24,8 @@ def main() -> None:
     for (label, filename, func, expected) in (
         ("Part 1", "inputs/day01_example.txt", part1, 186276),
         ("Part 1", "inputs/day01_full.txt", part1, 147517440),
-        ("Part 1", "inputs/day01_example.txt", part2, 193050),
-        ("Part 1", "inputs/day01_full.txt", part2, 333520242),
+        ("Part 2", "inputs/day01_example.txt", part2, 193050),
+        ("Part 2", "inputs/day01_full.txt", part2, 333520242),
     ):
         path = Path(__file__).parent / filename
         with open(path) as f:
