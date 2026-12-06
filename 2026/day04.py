@@ -38,8 +38,8 @@ def main() -> None:
     for (label, filename, func, expected) in (
         ("Part 1", "inputs/day04_part1_example.txt", part1, 16),
         ("Part 1", "inputs/day04_full.txt", part1, 7909),
-        ("Part 1", "inputs/day04_part2_example.txt", part2, 16),
-        ("Part 1", "inputs/day04_full.txt", part2, 1989),
+        ("Part 2", "inputs/day04_part2_example.txt", part2, 16),
+        ("Part 2", "inputs/day04_full.txt", part2, 1989),
     ):
         path = Path(__file__).parent / filename
         with open(path) as f:

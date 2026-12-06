@@ -61,11 +61,11 @@ def main() -> None:
         ("Part 1", "inputs/day02_part1_example3.txt", part1, 30),
         ("Part 1", "inputs/day02_part1_example4.txt", part1, 35),
         ("Part 1", "inputs/day02_full.txt", part1, 3773),
-        ("Part 1", "inputs/day02_part2_example1.txt", part2, 32),
-        ("Part 1", "inputs/day02_part2_example2.txt", part2, 33),
-        ("Part 1", "inputs/day02_part2_example3.txt", part2, 55),
-        ("Part 1", "inputs/day02_part2_example4.txt", part2, 103),
-        ("Part 1", "inputs/day02_full.txt", part2, 6151),
+        ("Part 2", "inputs/day02_part2_example1.txt", part2, 32),
+        ("Part 2", "inputs/day02_part2_example2.txt", part2, 33),
+        ("Part 2", "inputs/day02_part2_example3.txt", part2, 55),
+        ("Part 2", "inputs/day02_part2_example4.txt", part2, 103),
+        ("Part 2", "inputs/day02_full.txt", part2, 6151),
     ):
         path = Path(__file__).parent / filename
         with open(path) as f:
